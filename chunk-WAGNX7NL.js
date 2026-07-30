@@ -1,0 +1,1 @@
+import{b as e}from"./chunk-ZK4USORE.js";import{h as n}from"./chunk-B7O3QC5Z.js";var o=class extends e{show(i){return n(this,null,function*(){})}hide(i){return n(this,null,function*(){})}};export{o as SplashScreenWeb};
